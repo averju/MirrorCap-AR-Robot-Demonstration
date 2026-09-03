@@ -82,11 +82,9 @@ This project combines my background in enterprise AI product delivery with hands
 * Universal Manipulation Interface
 * Franka FR3
 * Numerical Jacobian and Damped Least Squares IK
-* Pose-ad
+* Pose tracking and spatial calibration
+* Learning from Demonstrations and policy-learning evaluation
 
----
-
-coff/live adviser and policy-learning evaluation
 
 ## Research Context
 
